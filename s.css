@@ -1,0 +1,68 @@
+body{
+    background-image: url(stars.jpg);
+    background-attachment: fixed;
+    color: white;
+}
+
+.title{
+   background-color: rgba(73, 54, 95, 0.7);
+    border: 1px solid #34344f;
+    border-radius: 12px;
+    padding: 30px;
+    margin: 100px 100px 0;
+    height: 200px;
+    color: #e5d8ff;
+}
+.starstypes{
+    text-align: center;
+    color: #e5d8ff;
+    margin-top: 50px;
+    font-size: larger;
+    margin-bottom: 20px;
+}
+
+.star1{
+    background-color: rgba(73, 54, 95, 0.7);
+    border: 1px solid #34344f;
+    border-radius: 12px;
+    padding: 30px;
+    margin: 100px 100px 0;
+    width: 800px;
+    height: 300px;
+    color: #e5d8ff;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.star1 img {
+  width: 300px;
+  height: 300px;
+  border-radius: 20px;
+  border: 2px solid #6d5a91;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.starsfacts{
+    background-color: rgba(73, 54, 95, 0.7);
+    border: 1px solid #34344f;
+    border-radius: 12px;
+    padding: 30px;
+    margin: 100px 100px 0;
+    width:700px;
+    height:200px;
+    color:#e5d8ff;
+    font:100px;
+
+}
+
+footer{
+
+  padding: 24px 30px;
+  text-align: left;
+}
+
+footer a{
+    color:#e5d8ff;
+}
